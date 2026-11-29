@@ -1,0 +1,77 @@
+# Python / 後端
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Node / Vue frontend / 前端
+node_modules/
+frontend/dist/
+frontend/coverage/
+frontend/.vite/
+*.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.eslintcache
+*.tsbuildinfo
+
+# Environment and secrets / 環境變數與機密
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# Generated data / 產生的資料
+# Synthetic output from the ballot generator is rebuilt from a seed.
+data/synthetic/
+data/generated/
+*.jsonl.gz
+
+# Real or unpublished ballot material must never be committed.
+# 真實或未公開的選票影像絕對不可提交。
+data/real/
+data/private/
+*.pdf
+
+# Model weights and inference artifacts / 模型權重與推論產物
+*.pt
+*.pth
+*.onnx
+*.engine
+*.pdparams
+*.pdiparams
+*.pdmodel
+models/
+.paddleocr/
+.paddlex/
+runs/
+weights/
+
+# Logs and temporary files / 日誌與暫存
+*.log
+logs/
+tmp/
+*.tmp
+
+# Editor and OS files / 編輯器與作業系統
+.DS_Store
+Thumbs.db
+.idea/
+*.swp
+*.swo
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
